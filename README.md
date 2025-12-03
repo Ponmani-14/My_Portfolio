@@ -6,7 +6,6 @@ A modern and responsive developer portfolio built using **React**, **Vite**, **T
 ## ✨ Features
 - Fast and lightweight (Vite + React)
 - Clean UI with TailwindCSS
-- 3D interactive models (Three.js)
 - Fully responsive design
 - Easy to customize (name, skills, projects, contact)
 
