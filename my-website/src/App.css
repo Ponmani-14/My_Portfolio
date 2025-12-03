@@ -1,0 +1,52 @@
+/* FULL DARK BACKGROUND */
+body {
+  @apply bg-gradient-to-b from-black via-[#1a1a2e] to-black text-white;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding-top: 80px; /* for fixed navbar */
+}
+
+html {
+  scroll-behavior: smooth;
+  margin: 0;
+}
+
+/* FLOATING ANIMATION */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* GRADIENT ANIMATION */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 300% 300%;
+  animation: gradientMove 4s ease infinite;
+}
+
+/* 🔥 MULTI-COLOR TEXT ANIMATION */
+@keyframes multicolorText {
+  0%   { color: #22d3ee; }   /* cyan-400 */
+  25%  { color: #818cf8; }   /* indigo-400 */
+  50%  { color: #c084fc; }   /* purple-400 */
+  75%  { color: #a5b4fc; }   /* indigo-300 */
+  100% { color: #22d3ee; }   /* cyan-400 */
+}
+
+.animate-multicolor {
+  animation: multicolorText 3s linear infinite;
+}
